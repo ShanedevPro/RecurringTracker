@@ -1,0 +1,2 @@
+# Deprecated: the recurring tracker now uses the native SwiftUI app.
+# The Python backend/CLI uses only the standard library.

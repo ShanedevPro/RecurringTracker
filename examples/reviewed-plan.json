@@ -1,0 +1,30 @@
+{
+  "document_title": "设施维护计划（2026 年 6 月执行）",
+  "calendar_name": "2026年6月设施维护计划",
+  "timezone": "Asia/Shanghai",
+  "workflow": "review_before_import",
+  "items": [
+    {
+      "row_number": "9",
+      "title": "提交空调滤芯更换申请",
+      "due_date": "2026-05-08",
+      "all_day": false,
+      "event_time": "17:00",
+      "source_time_text": "5 月 6 日至 8 日 17:00 前",
+      "notes": "路径：内部门户-设施-维护申请 文档中表述为截止前完成。",
+      "review_status": "ready",
+      "import_enabled": true
+    },
+    {
+      "row_number": "11",
+      "title": "设备巡检窗口",
+      "due_date": "",
+      "all_day": true,
+      "event_time": "",
+      "source_time_text": "5 月中旬",
+      "notes": "由运营团队安排，具体时间待定。 Time node is not specific enough for automatic calendar import.",
+      "review_status": "ambiguous",
+      "import_enabled": false
+    }
+  ]
+}
