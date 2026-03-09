@@ -118,6 +118,7 @@ This is intentionally macOS-only behavior.
 - Runtime data is stored under `local/`, which is gitignored.
 - Public examples are sanitized and use fictional maintenance scenarios.
 - The repository excludes real calendar IDs, real reminder history, and personal schedules.
+- Public privacy reviews should verify that no real calendar identifiers, personal schedules, private import documents, or machine-local paths are committed.
 
 ## Screenshots
 
